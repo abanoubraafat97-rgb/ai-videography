@@ -1,0 +1,4 @@
+ai-smart-reframer/
+├── main.py              # Core AI tracking and cropping logic
+├── requirements.txt     # Project dependencies
+└── README.md            # Setup and usage instructions
